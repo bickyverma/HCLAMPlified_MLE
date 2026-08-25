@@ -1,16 +1,114 @@
-# React + Vite
+# PathFinder — AI-Powered Personalized Learning Path Recommender
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+PathFinder is an AI-powered learning platform that helps learners identify skill gaps, discover relevant learning resources, generate personalized learning roadmaps, track progress, and receive AI-based learning recommendations.
 
-Currently, two official plugins are available:
+The project combines a React frontend with a FastAPI backend and integrates OpenAI for personalized learning assistance.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🚀 Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### 🔐 Authentication
+- User registration and login
+- JWT-based authentication
+- Protected API endpoints
+- Secure user-specific data access
 
-## Expanding the ESLint configuration
+### 👤 Learner Profile
+- Create and manage learner profiles
+- Store learning goals and background information
+- Retrieve personalized learner information
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 🧠 Skill Management
+- Add learner skills
+- Retrieve the current user's skills
+- Analyze skill gaps based on learning goals
+
+### 🎯 Skill Gap Analysis
+- Compare current skills with target career/learning goals
+- Identify missing skills
+- Generate learning recommendations based on skill gaps
+
+### 🗺️ Personalized Learning Roadmap
+- Generate a customized learning roadmap
+- Organize learning resources in a structured sequence
+- Retrieve the learner's active roadmap
+
+### 📊 Learning Progress
+- Track resource completion
+- Record progress percentage
+- Track time spent learning
+- Monitor overall learning progress
+
+### 📝 Assessments
+- Start assessments
+- Submit assessment results
+- Evaluate learner performance
+
+### 🤖 AI Recommendations
+- Personalized AI learning recommendations
+- AI-powered learning advice
+- Context-aware suggestions based on learner data
+
+---
+
+## 🏗️ Tech Stack
+
+### Frontend
+- React
+- Vite
+- JavaScript
+- React Router
+- CSS
+
+### Backend
+- Python
+- FastAPI
+- SQLAlchemy
+- SQLite
+- Pydantic
+- JWT Authentication
+
+### AI
+- OpenAI API
+
+### Development Tools
+- Git
+- GitHub
+- VS Code
+- Swagger / OpenAPI
+
+---
+
+## 📁 Project Structure
+
+```text
+PathFinder/
+│
+├── backend/
+│   ├── app/
+│   │   ├── core/
+│   │   ├── database/
+│   │   ├── models/
+│   │   ├── routes/
+│   │   ├── schemas/
+│   │   └── services/
+│   │
+│   ├── requirements.txt
+│   └── ...
+│
+├── frontend/
+│   ├── src/
+│   │   ├── assets/
+│   │   ├── pages/
+│   │   ├── services/
+│   │   ├── App.jsx
+│   │   └── main.jsx
+│   │
+│   ├── package.json
+│   └── ...
+│
+├── docs/
+│
+├── .gitignore
+└── README.md
