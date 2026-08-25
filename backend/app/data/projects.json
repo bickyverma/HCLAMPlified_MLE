@@ -1,0 +1,82 @@
+[
+  {
+    "title": "Personal Portfolio Website",
+    "description": "Build a responsive portfolio website showcasing projects and skills.",
+    "domain": "Web Development",
+    "difficulty": "Beginner",
+    "required_skills": "HTML,CSS,JavaScript",
+    "estimated_hours": 15
+  },
+  {
+    "title": "Weather Dashboard",
+    "description": "Build a weather application using a public API.",
+    "domain": "Web Development",
+    "difficulty": "Beginner",
+    "required_skills": "HTML,CSS,JavaScript,REST API",
+    "estimated_hours": 20
+  },
+  {
+    "title": "Task Management App",
+    "description": "Build a full-stack task management application.",
+    "domain": "Full Stack",
+    "difficulty": "Intermediate",
+    "required_skills": "React,Node.js,Express.js,SQL",
+    "estimated_hours": 45
+  },
+  {
+    "title": "E-Commerce Application",
+    "description": "Build a complete e-commerce platform with authentication and payments.",
+    "domain": "Full Stack",
+    "difficulty": "Advanced",
+    "required_skills": "React,Node.js,Express.js,SQL,REST API",
+    "estimated_hours": 80
+  },
+  {
+    "title": "Java Spring Boot API",
+    "description": "Build a production-style REST API using Spring Boot.",
+    "domain": "Backend Development",
+    "difficulty": "Intermediate",
+    "required_skills": "Java,Spring Boot,SQL,REST API",
+    "estimated_hours": 40
+  },
+  {
+    "title": "AI Chatbot",
+    "description": "Build an AI-powered conversational application.",
+    "domain": "Artificial Intelligence",
+    "difficulty": "Intermediate",
+    "required_skills": "Python,Generative AI,Prompt Engineering,REST API",
+    "estimated_hours": 35
+  },
+  {
+    "title": "RAG Document Assistant",
+    "description": "Build an AI assistant that answers questions from uploaded documents.",
+    "domain": "Artificial Intelligence",
+    "difficulty": "Advanced",
+    "required_skills": "Python,Generative AI,RAG,Prompt Engineering",
+    "estimated_hours": 50
+  },
+  {
+    "title": "Machine Learning Prediction System",
+    "description": "Build an ML application with training and prediction capabilities.",
+    "domain": "Artificial Intelligence",
+    "difficulty": "Intermediate",
+    "required_skills": "Python,Machine Learning,SQL",
+    "estimated_hours": 45
+  },
+  {
+    "title": "Developer Task Tracker",
+    "description": "Build a productivity dashboard for developers.",
+    "domain": "Full Stack",
+    "difficulty": "Intermediate",
+    "required_skills": "React,TypeScript,Node.js,SQL",
+    "estimated_hours": 40
+  },
+  {
+    "title": "Learning Management System",
+    "description": "Build a platform for courses, learners and progress tracking.",
+    "domain": "Full Stack",
+    "difficulty": "Advanced",
+    "required_skills": "React,Node.js,SQL,REST API,Git",
+    "estimated_hours": 70
+  }
+]

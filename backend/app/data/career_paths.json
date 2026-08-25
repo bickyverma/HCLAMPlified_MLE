@@ -1,0 +1,85 @@
+{
+  "Frontend Developer": {
+    "required_skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Git",
+      "React",
+      "TypeScript"
+    ]
+  },
+
+  "Backend Developer": {
+    "required_skills": [
+      "Python",
+      "SQL",
+      "Git",
+      "REST API",
+      "FastAPI",
+      "Database Design",
+      "Docker"
+    ]
+  },
+
+  "Full Stack Developer": {
+    "required_skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Git",
+      "React",
+      "Node.js",
+      "Express.js",
+      "SQL",
+      "REST API"
+    ]
+  },
+
+  "Java Backend Developer": {
+    "required_skills": [
+      "Java",
+      "SQL",
+      "Git",
+      "REST API",
+      "Spring Boot",
+      "Database Design",
+      "Docker"
+    ]
+  },
+
+  "Python Developer": {
+    "required_skills": [
+      "Python",
+      "Git",
+      "SQL",
+      "REST API",
+      "FastAPI",
+      "Database Design"
+    ]
+  },
+
+  "AI Engineer": {
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Generative AI",
+      "Prompt Engineering",
+      "RAG",
+      "LangChain",
+      "Git"
+    ]
+  },
+
+  "Machine Learning Engineer": {
+    "required_skills": [
+      "Python",
+      "Data Structures",
+      "Algorithms",
+      "Machine Learning",
+      "SQL",
+      "Git",
+      "Docker"
+    ]
+  }
+}

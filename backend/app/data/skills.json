@@ -1,0 +1,188 @@
+[
+  {
+    "name": "HTML",
+    "domain": "Web Development",
+    "description": "Markup language used to structure web pages.",
+    "level": "Beginner"
+  },
+  {
+    "name": "CSS",
+    "domain": "Web Development",
+    "description": "Styles and layouts for web applications.",
+    "level": "Beginner"
+  },
+  {
+    "name": "JavaScript",
+    "domain": "Web Development",
+    "description": "Programming language for interactive web applications.",
+    "level": "Intermediate"
+  },
+  {
+    "name": "React",
+    "domain": "Web Development",
+    "description": "JavaScript library for building user interfaces.",
+    "level": "Intermediate"
+  },
+  {
+    "name": "TypeScript",
+    "domain": "Web Development",
+    "description": "Typed programming language built on JavaScript.",
+    "level": "Intermediate"
+  },
+  {
+    "name": "Node.js",
+    "domain": "Backend Development",
+    "description": "JavaScript runtime for server-side applications.",
+    "level": "Intermediate"
+  },
+  {
+    "name": "Express.js",
+    "domain": "Backend Development",
+    "description": "Web framework for Node.js applications.",
+    "level": "Intermediate"
+  },
+  {
+    "name": "Java",
+    "domain": "Programming",
+    "description": "General-purpose object-oriented programming language.",
+    "level": "Beginner"
+  },
+  {
+    "name": "Python",
+    "domain": "Programming",
+    "description": "General-purpose programming language widely used in AI and backend development.",
+    "level": "Beginner"
+  },
+  {
+    "name": "C++",
+    "domain": "Programming",
+    "description": "High-performance general-purpose programming language.",
+    "level": "Intermediate"
+  },
+  {
+    "name": "SQL",
+    "domain": "Database",
+    "description": "Language used to query and manage relational databases.",
+    "level": "Beginner"
+  },
+  {
+    "name": "Database Design",
+    "domain": "Database",
+    "description": "Designing schemas, relationships and data storage systems.",
+    "level": "Intermediate"
+  },
+  {
+    "name": "Git",
+    "domain": "Developer Tools",
+    "description": "Distributed version control system.",
+    "level": "Beginner"
+  },
+  {
+    "name": "GitHub",
+    "domain": "Developer Tools",
+    "description": "Platform for hosting and collaborating on Git repositories.",
+    "level": "Beginner"
+  },
+  {
+    "name": "REST API",
+    "domain": "Backend Development",
+    "description": "Architectural approach for building web APIs.",
+    "level": "Intermediate"
+  },
+  {
+    "name": "FastAPI",
+    "domain": "Backend Development",
+    "description": "Modern Python framework for building APIs.",
+    "level": "Intermediate"
+  },
+  {
+    "name": "Django",
+    "domain": "Backend Development",
+    "description": "Python web framework for building robust applications.",
+    "level": "Intermediate"
+  },
+  {
+    "name": "Spring Boot",
+    "domain": "Backend Development",
+    "description": "Java framework for building production-ready backend applications.",
+    "level": "Intermediate"
+  },
+  {
+    "name": "MongoDB",
+    "domain": "Database",
+    "description": "Document-oriented NoSQL database.",
+    "level": "Intermediate"
+  },
+  {
+    "name": "PostgreSQL",
+    "domain": "Database",
+    "description": "Advanced open-source relational database.",
+    "level": "Intermediate"
+  },
+  {
+    "name": "Docker",
+    "domain": "DevOps",
+    "description": "Platform for containerizing applications.",
+    "level": "Intermediate"
+  },
+  {
+    "name": "Linux",
+    "domain": "Operating Systems",
+    "description": "Open-source operating system commonly used for development and servers.",
+    "level": "Beginner"
+  },
+  {
+    "name": "Data Structures",
+    "domain": "Computer Science",
+    "description": "Methods for organizing and managing data efficiently.",
+    "level": "Intermediate"
+  },
+  {
+    "name": "Algorithms",
+    "domain": "Computer Science",
+    "description": "Problem-solving procedures used in software development.",
+    "level": "Intermediate"
+  },
+  {
+    "name": "Machine Learning",
+    "domain": "Artificial Intelligence",
+    "description": "Algorithms that learn patterns from data.",
+    "level": "Intermediate"
+  },
+  {
+    "name": "Generative AI",
+    "domain": "Artificial Intelligence",
+    "description": "AI systems capable of generating text, code, images and other content.",
+    "level": "Intermediate"
+  },
+  {
+    "name": "RAG",
+    "domain": "Artificial Intelligence",
+    "description": "Retrieval-Augmented Generation for grounding LLM responses with external knowledge.",
+    "level": "Advanced"
+  },
+  {
+    "name": "LangChain",
+    "domain": "Artificial Intelligence",
+    "description": "Framework for building applications powered by language models.",
+    "level": "Intermediate"
+  },
+  {
+    "name": "Prompt Engineering",
+    "domain": "Artificial Intelligence",
+    "description": "Designing effective prompts for large language models.",
+    "level": "Beginner"
+  },
+  {
+    "name": "Cloud Computing",
+    "domain": "Cloud",
+    "description": "Using remote computing, storage and infrastructure services.",
+    "level": "Intermediate"
+  },
+{
+    "name": "HTTP",
+    "domain": "Web Development",
+    "description": "Protocol used for communication between clients and web servers.",
+    "level": "Beginner"
+  }
+]

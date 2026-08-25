@@ -1,0 +1,110 @@
+[
+  {
+    "skill": "JavaScript",
+    "question": "Which keyword declares a block-scoped variable?",
+    "option_a": "var",
+    "option_b": "let",
+    "option_c": "define",
+    "option_d": "static",
+    "correct_answer": "B"
+  },
+  {
+    "skill": "JavaScript",
+    "question": "Which method converts JSON text into a JavaScript object?",
+    "option_a": "JSON.parse()",
+    "option_b": "JSON.stringify()",
+    "option_c": "JSON.convert()",
+    "option_d": "JSON.object()",
+    "correct_answer": "A"
+  },
+  {
+    "skill": "JavaScript",
+    "question": "Which value represents an intentional absence of a value?",
+    "option_a": "undefined",
+    "option_b": "empty",
+    "option_c": "null",
+    "option_d": "void",
+    "correct_answer": "C"
+  },
+  {
+    "skill": "Python",
+    "question": "Which keyword defines a function in Python?",
+    "option_a": "function",
+    "option_b": "define",
+    "option_c": "func",
+    "option_d": "def",
+    "correct_answer": "D"
+  },
+  {
+    "skill": "Python",
+    "question": "Which data type stores key-value pairs?",
+    "option_a": "list",
+    "option_b": "tuple",
+    "option_c": "dictionary",
+    "option_d": "set",
+    "correct_answer": "C"
+  },
+  {
+    "skill": "Java",
+    "question": "Which keyword is used to inherit a class?",
+    "option_a": "implements",
+    "option_b": "extends",
+    "option_c": "inherits",
+    "option_d": "super",
+    "correct_answer": "B"
+  },
+  {
+    "skill": "Java",
+    "question": "Which collection does not allow duplicate elements?",
+    "option_a": "List",
+    "option_b": "ArrayList",
+    "option_c": "Set",
+    "option_d": "Queue",
+    "correct_answer": "C"
+  },
+  {
+    "skill": "SQL",
+    "question": "Which command retrieves data from a database?",
+    "option_a": "GET",
+    "option_b": "SELECT",
+    "option_c": "FETCH",
+    "option_d": "READ",
+    "correct_answer": "B"
+  },
+  {
+    "skill": "SQL",
+    "question": "Which clause filters rows?",
+    "option_a": "WHERE",
+    "option_b": "FILTER",
+    "option_c": "HAVING",
+    "option_d": "LIMIT",
+    "correct_answer": "A"
+  },
+  {
+    "skill": "React",
+    "question": "What is used to manage local component state?",
+    "option_a": "useState",
+    "option_b": "useData",
+    "option_c": "stateHook",
+    "option_d": "setStateOnly",
+    "correct_answer": "A"
+  },
+  {
+    "skill": "HTML",
+    "question": "Which element represents the largest heading?",
+    "option_a": "<heading>",
+    "option_b": "<h6>",
+    "option_c": "<h1>",
+    "option_d": "<head>",
+    "correct_answer": "C"
+  },
+  {
+    "skill": "CSS",
+    "question": "Which property changes text color?",
+    "option_a": "font-color",
+    "option_b": "text-color",
+    "option_c": "color",
+    "option_d": "foreground",
+    "correct_answer": "C"
+  }
+]

@@ -1,0 +1,78 @@
+[
+  {
+    "skill": "CSS",
+    "prerequisite": "HTML"
+  },
+  {
+    "skill": "JavaScript",
+    "prerequisite": "HTML"
+  },
+  {
+    "skill": "React",
+    "prerequisite": "JavaScript"
+  },
+  {
+    "skill": "TypeScript",
+    "prerequisite": "JavaScript"
+  },
+  {
+    "skill": "Node.js",
+    "prerequisite": "JavaScript"
+  },
+  {
+    "skill": "Express.js",
+    "prerequisite": "Node.js"
+  },
+  {
+    "skill": "REST API",
+    "prerequisite": "HTTP"
+  },
+  {
+    "skill": "Spring Boot",
+    "prerequisite": "Java"
+  },
+  {
+    "skill": "Spring Boot",
+    "prerequisite": "SQL"
+  },
+  {
+    "skill": "FastAPI",
+    "prerequisite": "Python"
+  },
+  {
+    "skill": "MongoDB",
+    "prerequisite": "Database Design"
+  },
+  {
+    "skill": "PostgreSQL",
+    "prerequisite": "SQL"
+  },
+  {
+    "skill": "Docker",
+    "prerequisite": "Linux"
+  },
+  {
+    "skill": "Machine Learning",
+    "prerequisite": "Python"
+  },
+  {
+    "skill": "Generative AI",
+    "prerequisite": "Python"
+  },
+  {
+    "skill": "Prompt Engineering",
+    "prerequisite": "Generative AI"
+  },
+  {
+    "skill": "RAG",
+    "prerequisite": "Generative AI"
+  },
+  {
+    "skill": "RAG",
+    "prerequisite": "Prompt Engineering"
+  },
+  {
+    "skill": "LangChain",
+    "prerequisite": "Python"
+  }
+]

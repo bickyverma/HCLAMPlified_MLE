@@ -1,0 +1,202 @@
+[
+  {
+    "title": "HTML & CSS Fundamentals",
+    "description": "Learn the foundations of web page structure, styling and responsive layouts.",
+    "domain": "Web Development",
+    "skill_name": "HTML",
+    "level": "Beginner",
+    "duration_hours": 15,
+    "resource_url": "https://developer.mozilla.org/en-US/docs/Learn_web_development",
+    "is_free": true
+  },
+  {
+    "title": "JavaScript Fundamentals",
+    "description": "Learn variables, functions, arrays, objects, DOM and modern JavaScript.",
+    "domain": "Web Development",
+    "skill_name": "JavaScript",
+    "level": "Beginner",
+    "duration_hours": 25,
+    "resource_url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+    "is_free": true
+  },
+  {
+    "title": "React Fundamentals",
+    "description": "Build interactive user interfaces using React components and state.",
+    "domain": "Web Development",
+    "skill_name": "React",
+    "level": "Beginner",
+    "duration_hours": 30,
+    "resource_url": "https://react.dev/learn",
+    "is_free": true
+  },
+  {
+    "title": "TypeScript for Developers",
+    "description": "Learn static typing and modern TypeScript development.",
+    "domain": "Web Development",
+    "skill_name": "TypeScript",
+    "level": "Intermediate",
+    "duration_hours": 20,
+    "resource_url": "https://www.typescriptlang.org/docs/",
+    "is_free": true
+  },
+  {
+    "title": "Node.js Fundamentals",
+    "description": "Learn server-side JavaScript and build backend applications.",
+    "domain": "Backend Development",
+    "skill_name": "Node.js",
+    "level": "Intermediate",
+    "duration_hours": 25,
+    "resource_url": "https://nodejs.org/en/learn",
+    "is_free": true
+  },
+  {
+    "title": "Express.js API Development",
+    "description": "Build REST APIs using Node.js and Express.",
+    "domain": "Backend Development",
+    "skill_name": "Express.js",
+    "level": "Intermediate",
+    "duration_hours": 20,
+    "resource_url": "https://expressjs.com/",
+    "is_free": true
+  },
+  {
+    "title": "Java Programming",
+    "description": "Learn Java syntax, OOP, collections and exception handling.",
+    "domain": "Programming",
+    "skill_name": "Java",
+    "level": "Beginner",
+    "duration_hours": 40,
+    "resource_url": "https://dev.java/learn/",
+    "is_free": true
+  },
+  {
+    "title": "Python Programming",
+    "description": "Learn Python fundamentals and object-oriented programming.",
+    "domain": "Programming",
+    "skill_name": "Python",
+    "level": "Beginner",
+    "duration_hours": 35,
+    "resource_url": "https://docs.python.org/3/tutorial/",
+    "is_free": true
+  },
+  {
+    "title": "SQL Fundamentals",
+    "description": "Learn queries, joins, aggregation and database operations.",
+    "domain": "Database",
+    "skill_name": "SQL",
+    "level": "Beginner",
+    "duration_hours": 20,
+    "resource_url": "https://www.postgresql.org/docs/",
+    "is_free": true
+  },
+  {
+    "title": "Git & GitHub Essentials",
+    "description": "Learn version control, branching and collaborative development.",
+    "domain": "Developer Tools",
+    "skill_name": "Git",
+    "level": "Beginner",
+    "duration_hours": 10,
+    "resource_url": "https://git-scm.com/doc",
+    "is_free": true
+  },
+  {
+    "title": "REST API Development",
+    "description": "Understand HTTP, REST architecture and API design.",
+    "domain": "Backend Development",
+    "skill_name": "REST API",
+    "level": "Intermediate",
+    "duration_hours": 15,
+    "resource_url": "https://developer.mozilla.org/en-US/docs/Web/HTTP",
+    "is_free": true
+  },
+  {
+    "title": "FastAPI Development",
+    "description": "Build modern Python APIs using FastAPI.",
+    "domain": "Backend Development",
+    "skill_name": "FastAPI",
+    "level": "Intermediate",
+    "duration_hours": 20,
+    "resource_url": "https://fastapi.tiangolo.com/tutorial/",
+    "is_free": true
+  },
+  {
+    "title": "Spring Boot Fundamentals",
+    "description": "Build Java backend applications with Spring Boot.",
+    "domain": "Backend Development",
+    "skill_name": "Spring Boot",
+    "level": "Intermediate",
+    "duration_hours": 35,
+    "resource_url": "https://spring.io/guides",
+    "is_free": true
+  },
+  {
+    "title": "MongoDB Fundamentals",
+    "description": "Learn document databases and MongoDB operations.",
+    "domain": "Database",
+    "skill_name": "MongoDB",
+    "level": "Intermediate",
+    "duration_hours": 15,
+    "resource_url": "https://www.mongodb.com/docs/",
+    "is_free": true
+  },
+  {
+    "title": "Data Structures & Algorithms",
+    "description": "Learn arrays, linked lists, trees, graphs and algorithms.",
+    "domain": "Computer Science",
+    "skill_name": "Data Structures",
+    "level": "Intermediate",
+    "duration_hours": 60,
+    "resource_url": "https://visualgo.net/",
+    "is_free": true
+  },
+  {
+    "title": "Machine Learning Fundamentals",
+    "description": "Learn supervised, unsupervised learning and model evaluation.",
+    "domain": "Artificial Intelligence",
+    "skill_name": "Machine Learning",
+    "level": "Intermediate",
+    "duration_hours": 50,
+    "resource_url": "https://scikit-learn.org/stable/getting_started.html",
+    "is_free": true
+  },
+  {
+    "title": "Generative AI Fundamentals",
+    "description": "Understand LLMs, embeddings, prompting and AI application development.",
+    "domain": "Artificial Intelligence",
+    "skill_name": "Generative AI",
+    "level": "Intermediate",
+    "duration_hours": 25,
+    "resource_url": "https://platform.openai.com/docs/",
+    "is_free": true
+  },
+  {
+    "title": "Prompt Engineering",
+    "description": "Learn techniques for designing effective prompts for LLM applications.",
+    "domain": "Artificial Intelligence",
+    "skill_name": "Prompt Engineering",
+    "level": "Beginner",
+    "duration_hours": 10,
+    "resource_url": "https://platform.openai.com/docs/guides/prompt-engineering",
+    "is_free": true
+  },
+  {
+    "title": "RAG Application Development",
+    "description": "Build retrieval-augmented generation applications using external knowledge.",
+    "domain": "Artificial Intelligence",
+    "skill_name": "RAG",
+    "level": "Advanced",
+    "duration_hours": 30,
+    "resource_url": "https://python.langchain.com/docs/",
+    "is_free": true
+  },
+  {
+    "title": "Docker Fundamentals",
+    "description": "Learn containers, images and application deployment.",
+    "domain": "DevOps",
+    "skill_name": "Docker",
+    "level": "Intermediate",
+    "duration_hours": 15,
+    "resource_url": "https://docs.docker.com/get-started/",
+    "is_free": true
+  }
+]
