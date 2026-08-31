@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # PathFinder — AI-Powered Personalized Learning Path Recommender
 
 PathFinder is an AI-powered learning platform that helps learners identify skill gaps, discover relevant learning resources, generate personalized learning roadmaps, track progress, and receive AI-based learning recommendations.
@@ -112,3 +113,59 @@ PathFinder/
 │
 ├── .gitignore
 └── README.md
+=======
+# PathFinder Frontend
+
+A modern, production-quality frontend for the PathFinder AI-Powered Personalized Learning Path Recommender. 
+
+Built with **React (Vite)**, **TypeScript**, and **Tailwind CSS**.
+
+## Tech Stack
+- React 19 (Vite)
+- TypeScript
+- Tailwind CSS v4
+- React Router v7
+- React Query (TanStack Query) v5
+- React Hook Form + Zod
+- Axios
+- Framer Motion
+- Lucide React
+- Sonner (Toasts)
+
+## Folder Structure
+- `src/api` - Axios instance and interceptors.
+- `src/components/ui` - Reusable UI components (Button, Input, Card).
+- `src/components/layout` - Layout components (Navbar, Sidebar).
+- `src/context` - React Context (AuthContext).
+- `src/hooks` - React Query custom hooks for API integration.
+- `src/pages` - Main application pages (Landing, Login, Dashboard, etc.).
+- `src/routes` - Application routing configurations.
+- `src/types` - TypeScript interfaces mapped to backend schemas.
+- `src/utils` - Utility functions (e.g., `cn` for Tailwind class merging).
+
+## Running the Application
+
+### 1. Set the API URL (Optional)
+If your backend is not running on `http://localhost:8000`, create a `.env` file in the `frontend` directory and specify the URL:
+```env
+VITE_API_URL=http://your-backend-url
+```
+
+### 2. Install Dependencies
+```bash
+cd frontend
+npm install
+```
+
+### 3. Start the Development Server
+```bash
+npm run dev
+```
+The application will be accessible at `http://localhost:5173`.
+
+### 4. Build for Production
+```bash
+npm run build
+```
+This will compile the TypeScript code and generate static files in the `dist` folder.
+>>>>>>> 70a4a2a (Update frontend and learning path features)
